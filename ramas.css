@@ -1,0 +1,11 @@
+#titulo{
+    color: blue;
+    background-color: red;
+    border: solid 5px rgb(179, 0, 0);
+}
+#subtitulo{
+    background-color: #0000ff;
+    border: solid 5px rgb(3, 3, 160);
+    color: red;
+
+}
